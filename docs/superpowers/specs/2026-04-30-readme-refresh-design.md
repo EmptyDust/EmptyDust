@@ -13,19 +13,21 @@ Use the "Signal-first dashboard" layout:
 1. Hero section with a concise identity line: "Hi, I'm EmptyDust / fengling".
 2. Short English intro describing a Shanghai-based student interested in AI, systems, and practical tools.
 3. Compact badges for focus areas and tools.
-4. A small "Current Focus" section for Deep Learning, Multi-Agent systems, Flutter/Golang apps, and a SUEP helper.
+4. A small "Current Focus" section for Deep Learning, Multi-Agent systems, Python/Java/C++ fundamentals, and a SUEP helper.
 5. A "Tech Stack" section with language/tool badges.
 6. Blog and contact links in a compact section.
 7. GitHub stats cards after the human introduction.
 8. WakaTime development metrics in a collapsible details block.
+9. Preserve the existing anime-style header image at the top of the README.
 
 ## Content Rules
 
 - Use English as the primary language.
 - Keep the copy concise and scannable.
 - Preserve existing contact links and blog URL unless they are intentionally removed later.
-- Keep ACGN and Go as personal interests, but make them secondary to the developer profile.
+- Keep ACGN and Weiqi as personal interests, but make them secondary to the developer profile.
 - Do not add generated artwork, custom SVG banners, or new runtime dependencies.
+- Keep the existing header image URL: `https://bu.dusays.com/2025/03/21/67dc3ca22d617.jpg`.
 
 ## WakaTime Compatibility
 
@@ -47,4 +49,3 @@ Before committing the implementation:
 3. Confirm Markdown structure is readable with balanced `<details>` tags.
 4. Run `git diff --check`.
 5. Inspect the final README diff for accidental edits inside generated metrics beyond wrapper placement.
-

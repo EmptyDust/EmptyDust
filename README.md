@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://bu.dusays.com/2025/03/21/67dc3ca22d617.jpg" alt="Header banner" width="100%" />
+
 # Hi, I'm EmptyDust / fengling
 
 Shanghai-based student building practical tools and exploring AI systems.
@@ -13,7 +15,7 @@ Shanghai-based student building practical tools and exploring AI systems.
 ## Current Focus
 
 - Deep Learning and Multi-Agent systems
-- Flutter and Golang app development
+- Python, Java, and C++ fundamentals
 - A helper website for SUEP students
 - Competitive programming with C++
 
@@ -22,12 +24,10 @@ Shanghai-based student building practical tools and exploring AI systems.
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 ## About
 
-I also enjoy ACGN and the board game Go. The name EmptyDust comes from an old Chinese online name; it roughly means not overthinking too much. You can call me fengling.
+I also enjoy ACGN and Weiqi. The name EmptyDust comes from an old Chinese online name; it roughly means not overthinking too much. You can call me fengling.
 
 ## GitHub Snapshot
 
