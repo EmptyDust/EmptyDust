@@ -1,41 +1,44 @@
-![923982eee0d44ce18f984c047b083b1f.jpg](https://bu.dusays.com/2025/03/21/67dc3ca22d617.jpg)
+<div align="center">
+
+# Hi, I'm EmptyDust / fengling
+
+Shanghai-based student building practical tools and exploring AI systems.
+
+[![Blog](https://img.shields.io/badge/Blog-emptydust.com-111827?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://www.emptydust.com/)
+[![Email](https://img.shields.io/badge/Email-yuxiubai2024%40foxmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:yuxiubai2024@foxmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-fenglingyexing%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fenglingyexing@gmail.com)
+
+</div>
+
+## Current Focus
+
+- Deep Learning and Multi-Agent systems
+- Flutter and Golang app development
+- A helper website for SUEP students
+- Competitive programming with C++
+
+## Tech Stack
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+## About
+
+I also enjoy ACGN and the board game Go. The name EmptyDust comes from an old Chinese online name; it roughly means not overthinking too much. You can call me fengling.
+
+## GitHub Snapshot
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=emptydust&show_icons=true&count_private=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=en" alt="EmptyDust GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emptydust&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=en" alt="EmptyDust top languages" />
+</div>
+
 <details>
-<summary>Self introduction</summary>
+<summary>Development Metrics</summary>
 
-## Empty_Dust's self introduction 👋
-### Abstract
-Hi! I'm Empty_Dust, a student in Shanghai, China.\
-My major: Daydreamer.\
-My tech stack: CPP (CP), Python (Newbie), JAVA, Golang.\
-My hobbies: ACGN, Go(A kind of chess)
-
-### About my name
-- This is a directly translation from my past Chinese online name;
-- Which means not to think too much;
-- Now you can call me fengling.
-
-### Some plans
-- Deep Learning;
-- Multi-Agent;
-- Flutter&Golang APP;
-- A website helper for SUEP students.
-
-### Blog
-- [Fengling's Blog](https://www.emptydust.com/)
-
-### Contact me
-- Email: yuxiubai2024@foxmail.com
-- Email: fenglingyexing@gmail.com
-
-</details>
-
-<details>
-<summary>Stats</summary>
- 
-### github stats
-<img align="" height="160px" src="https://github-readme-stats.vercel.app/api?username=emptydust&show_icons=true&count_private=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=en"/><img align="" height="160px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emptydust&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=en"/>
-
-### wakaTime
 <!--START_SECTION:waka-->
 ![Code Time](https://img.shields.io/badge/Code%20Time-633%20hrs%2023%20mins-blue?style=flat)
 
