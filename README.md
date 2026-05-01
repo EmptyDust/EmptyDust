@@ -19,6 +19,14 @@ Shanghai-based student building practical tools and exploring AI systems.
 - A helper website for SUEP students
 - Competitive programming with C++
 
+## Competitive Programming
+
+| Year | Contest | Award |
+| --- | --- | --- |
+| 2024 | ICPC Asia Regional Contest Hangzhou Site | Silver Medal |
+| 2024 | CCPC Jinan Site | Silver Medal |
+| 2024 | CCPC Final | Bronze Medal |
+
 ## Tech Stack
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
