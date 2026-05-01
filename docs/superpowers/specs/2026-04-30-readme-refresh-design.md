@@ -11,7 +11,7 @@ Refresh the profile README so it reads like a clean English-first developer dash
 Use the "Signal-first dashboard" layout:
 
 1. Hero section with a concise identity line: "Hi, I'm EmptyDust / fengling".
-2. Short English intro describing a Shanghai-based student interested in AI, systems, and practical tools.
+2. Motto line in Chinese with English translation: "念念不忘，必有回响。 / What stays in mind will one day echo back."
 3. Compact badges for focus areas and tools.
 4. A small "Current Focus" section for Deep Learning, Multi-Agent systems, Python/Java/C++ fundamentals, and a SUEP helper.
 5. A "Tech Stack" section with language/tool badges.
@@ -24,7 +24,7 @@ Use the "Signal-first dashboard" layout:
 
 - Use English as the primary language.
 - Keep the copy concise and scannable.
-- Preserve existing contact links and blog URL unless they are intentionally removed later.
+- Preserve the blog link and Gmail contact badge.
 - Keep ACGN and Weiqi as personal interests, but make them secondary to the developer profile.
 - Do not add generated artwork, custom SVG banners, or new runtime dependencies.
 - Keep the existing header image URL: `https://bu.dusays.com/2025/03/21/67dc3ca22d617.jpg`.

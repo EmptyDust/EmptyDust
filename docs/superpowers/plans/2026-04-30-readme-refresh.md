@@ -26,10 +26,11 @@ Replace the current README with this structure:
 
 # Hi, I'm EmptyDust / fengling
 
-Shanghai-based student building practical tools and exploring AI systems.
+念念不忘，必有回响。
+
+What stays in mind will one day echo back.
 
 [![Blog](https://img.shields.io/badge/Blog-emptydust.com-111827?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://www.emptydust.com/)
-[![Email](https://img.shields.io/badge/Email-yuxiubai2024%40foxmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:yuxiubai2024@foxmail.com)
 [![Gmail](https://img.shields.io/badge/Gmail-fenglingyexing%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fenglingyexing@gmail.com)
 
 </div>
