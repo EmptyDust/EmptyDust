@@ -17,7 +17,6 @@ What stays in mind will one day echo back.
 
 - Deep Learning and Multi-Agent systems
 - Python, Java, and C++ fundamentals
-- A helper website for SUEP students
 - Competitive programming with C++
 
 ## Competitive Programming
@@ -36,7 +35,7 @@ What stays in mind will one day echo back.
 
 ## About
 
-I also enjoy ACGN and Weiqi. The name EmptyDust comes from an old Chinese online name; it roughly means not overthinking too much. You can call me fengling.
+I also enjoy ACGN and Weiqi. You can call me fengling.
 
 ## GitHub Snapshot
 
