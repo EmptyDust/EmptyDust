@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
+  <title id="title">EmptyDust GitHub stats</title>
+  <desc id="desc">Placeholder card. GitHub Actions will generate the live stats SVG after the next workflow run.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC6C6C" />
+      <stop offset="35%" stop-color="#FFD479" />
+      <stop offset="68%" stop-color="#FFFC79" />
+      <stop offset="100%" stop-color="#73FA79" />
+    </linearGradient>
+  </defs>
+  <rect width="495" height="195" rx="18" fill="url(#bg)" />
+  <text x="28" y="52" fill="#1f2328" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="28" font-weight="700">
+    GitHub Stats
+  </text>
+  <text x="28" y="92" fill="#1f2328" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16">
+    Static card pending workflow generation.
+  </text>
+  <text x="28" y="122" fill="#1f2328" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16">
+    Push this change or run "README Cards" manually.
+  </text>
+  <text x="28" y="160" fill="#1f2328" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="14" opacity="0.78">
+    Output path: profile/stats.svg
+  </text>
+</svg>

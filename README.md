@@ -40,8 +40,8 @@ I also enjoy ACGN and Weiqi. You can call me fengling.
 ## GitHub Snapshot
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=emptydust&show_icons=true&count_private=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=en" alt="EmptyDust GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emptydust&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=en" alt="EmptyDust top languages" />
+  <img height="160" src="./profile/stats.svg" alt="EmptyDust GitHub stats" />
+  <img height="160" src="./profile/top-langs.svg" alt="EmptyDust top languages" />
 </div>
 
 <details>
