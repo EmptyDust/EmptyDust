@@ -62,7 +62,9 @@ jobs:
           start, end = '<!--START_SECTION:cards_updated-->', '<!--END_SECTION:cards_updated-->'
           if text.count(start) != 1 or text.count(end) != 1:
               raise ValueError('Expected exactly one pair of card update markers')
-          updated = datetime.now(ZoneInfo('Asia/Shanghai')).strftime('%Y-%m-%d %H:%M')
+          now = datetime.now(ZoneInfo('Asia/Shanghai'))
+          updated = now.strftime('%Y-%m-%d %H:%M')
+          version = now.strftime('%Y%m%d%H%M%S')
           text, count = re.subn(
               re.escape(start) + r'.*?' + re.escape(end),
               f'{start}\n<sub>Updated {updated} (UTC+8) · refreshed daily</sub>\n{end}',
@@ -70,6 +72,13 @@ jobs:
           )
           if count != 1:
               raise ValueError('Could not update the cards timestamp')
+          for name in required_fields:
+              text, count = re.subn(
+                  r'src="\./profile/' + re.escape(name) + r'(?:\?[^"\s]*)?"',
+                  f'src="./profile/{name}?v={version}"', text,
+              )
+              if count != 1:
+                  raise ValueError(f'Expected exactly one README image for {name}')
           for name in required_fields:
               shutil.copyfile(Path('.generated') / name, Path('profile') / name)
           readme.write_text(text)
