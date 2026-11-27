@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://bu.dusays.com/2025/03/21/67dc3ca22d617.jpg" alt="Header banner" width="100%" />
+<img src="./assets/header.webp" alt="Illustrated header banner" width="100%" />
 
 # Hi, I'm EmptyDust / fengling
 
@@ -15,9 +15,18 @@ What stays in mind will one day echo back.
 
 ## Current Focus
 
-- Deep Learning and Multi-Agent systems
-- Python, Java, and C++ fundamentals
-- Competitive programming with C++
+- Cross-device utilities with native Android and macOS clients
+- Study tools built with Python and browser-based interfaces
+- Competitive programming, C++ templates, and algorithm writeups
+- Exploring deep learning and multi-agent systems
+
+## Selected Projects
+
+| Project | What I build |
+| --- | --- |
+| [Pocket Clipboard](https://github.com/EmptyDust/pocket-clipboard) | Send photos from Android to the macOS clipboard using native clients and a Node.js relay. |
+| [Algorithm Codes & Writeups](https://github.com/EmptyDust/Algorithm-Codes-and-writeups) | C++ contest solutions, reusable algorithm templates, and training notes. |
+| [Study Notes & Tools](https://github.com/EmptyDust/kaoyan-study) | Study notes, interactive math visualizations, and a local practice app with timed sessions and answer uploads. |
 
 ## Competitive Programming
 
@@ -32,56 +41,34 @@ What stays in mind will one day echo back.
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 ## About
 
 I also enjoy ACGN and Weiqi. You can call me fengling.
 
-## GitHub Snapshot
+## Activity
+
+### GitHub
+
+GitHub contributions and repository language distribution. Language shares reflect code in repositories.
 
 <div align="center">
-  <img height="160" src="./profile/stats.svg" alt="EmptyDust GitHub stats" />
-  <img height="160" src="./profile/top-langs.svg" alt="EmptyDust top languages" />
+  <img width="49%" src="./profile/stats.svg" alt="EmptyDust GitHub activity" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Language distribution across EmptyDust's repositories" />
 </div>
 
+<!--START_SECTION:cards_updated-->
+<!--END_SECTION:cards_updated-->
+
 <details>
-<summary>Development Metrics</summary>
+<summary>WakaTime · coding activity over the last 7 days</summary>
+
+Coding time recorded by WakaTime-enabled editors.
 
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.22%20million%20lines%20of%20code-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 3.7 MB Used in GitHub's Storage 
- > 
-> 🏆 321 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 56 Public Repositories 
- > 
-> 🔑 7 Private Repositories 
- > 
-**I Mostly Code in Python** 
-
-```text
-Python                   16 repos            ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   39.02 % 
-Java                     7 repos             ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   17.07 % 
-JavaScript               2 repos             ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   04.88 % 
-Shell                    1 repo              ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.44 % 
-Vue                      1 repo              ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.44 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/EmptyDust/EmptyDust/main/assets/bar_graph.png)
-
-
- Last Updated on 15/05/2026 17:52:13 UTC
 <!--END_SECTION:waka-->
 
 </details>
