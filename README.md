@@ -67,10 +67,10 @@ I also enjoy ACGN and Weiqi. You can call me fengling.
 GitHub contributions and repository language distribution for [@EmptyDust](https://github.com/EmptyDust). Language shares reflect code in repositories.
 
 <div align="center">
-  <img width="420" src="./profile/stats.svg?v=20261208131212" alt="EmptyDust GitHub activity" />
-  <img width="420" src="./profile/top-langs.svg?v=20261208131212" alt="Language distribution across EmptyDust's repositories" />
+  <img width="420" src="./profile/stats.svg?v=20261209095712" alt="EmptyDust GitHub activity" />
+  <img width="420" src="./profile/top-langs.svg?v=20261209095712" alt="Language distribution across EmptyDust's repositories" />
 </div>
 
 <!--START_SECTION:cards_updated-->
-<sub>Updated 2026-12-08 13:12 (UTC+8) · refreshed daily</sub>
+<sub>Updated 2026-12-09 09:57 (UTC+8) · refreshed daily</sub>
 <!--END_SECTION:cards_updated-->
